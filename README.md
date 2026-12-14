@@ -1,10 +1,14 @@
 # Bilibili API（B站 API）
 
+> **已并入 [china-social-media-api/bilibili](https://github.com/everyinfra/china-social-media-api/tree/main/bilibili)**，这个仓不再更新。
+>
+> **This repo has moved to [china-social-media-api/bilibili](https://github.com/everyinfra/china-social-media-api/tree/main/bilibili).** It is archived and no longer updated.
+
 [English](#english) · [中文](#中文)
 
 ## English
 
-This repo reads public Bilibili data with Python or curl. You can search videos by keyword, read video details and comments, and look up an uploader's profile and videos. You need one EveryInfra API key. You do not need a Bilibili account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 5 capabilities cost $0.56 per 1,000 calls (about $0.00056 per call). Failed calls and empty results are not charged. The EveryInfra Bilibili API has 8 capabilities, all listed on the platform page: <https://everyinfra.com/en/bilibili-api?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=en_intro>
+This repo reads public Bilibili data with Python or curl. You can search videos by keyword, read video details and comments, and look up an uploader's profile and videos. You need one EveryInfra API key. You do not need a Bilibili account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 5 capabilities cost $0.56 per 1,000 calls (about $0.00056 per call). Failed calls are not charged. The EveryInfra Bilibili API has 8 capabilities, all listed on the platform page: <https://everyinfra.com/en/bilibili-api?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=en_intro>
 
 ### Quick start
 
@@ -73,8 +77,7 @@ Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a U
 | `profile` | $0.56 |
 | `user_posts` | $0.56 |
 
-- Billing is per call, about $0.00056 each. Failed calls, empty results, parameter errors, and authentication failures are not charged.
-- A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=en_pricing>
+- Billing is per call, about $0.00056 each. Failed calls, parameter errors, and authentication failures are not charged.
 - Prices for the other 3 Bilibili capabilities are on the platform page: <https://everyinfra.com/en/bilibili-api?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=en_pricing>
 
 ### Fields
@@ -195,7 +198,7 @@ No. Send the `Authorization: Bearer` header with your API key. The request body 
 
 **How much does it cost? Are failed calls charged? Is there a free allowance?**
 
-Billing is per call, from $0.56 per 1,000 calls. Failed calls, empty results, parameter errors, and authentication failures are not charged. A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=en_faq>
+Billing is per call, from $0.56 per 1,000 calls. Failed calls, parameter errors, and authentication failures are not charged.
 
 **Can I connect the Bilibili API to Claude or Cursor?**
 
@@ -234,7 +237,7 @@ Before release, we ran the 5 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 B站公开数据：按关键词搜视频，读视频详情和评论，查 UP 主主页和投稿。只需一把 EveryInfra API Key，不用 B站账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 5 个能力每千次 $0.56（每次约 $0.00056），失败和空结果不收费。B站共 8 个能力：<https://everyinfra.com/bilibili-api?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=zh_intro>
+本仓库用 Python 或 curl 读 B站公开数据：按关键词搜视频，读视频详情和评论，查 UP 主主页和投稿。只需一把 EveryInfra API Key，不用 B站账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 5 个能力每千次 $0.56（每次约 $0.00056），失败不收费。B站共 8 个能力：<https://everyinfra.com/bilibili-api?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=zh_intro>
 
 ### 快速开始
 
@@ -303,8 +306,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | 主页或对象详情 | `profile` | $0.56 |
 | 用户内容 | `user_posts` | $0.56 |
 
-- 按调用次数计费，每次约 $0.00056；失败、空结果、参数错误和鉴权失败都不收费。
-- 新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=zh_pricing>
+- 按调用次数计费，每次约 $0.00056；失败、参数错误和鉴权失败都不收费。
 - B站其他 3 个能力的单价见平台页 <https://everyinfra.com/bilibili-api?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=zh_pricing>
 
 ### 返回字段
@@ -425,7 +427,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 **怎么收费？失败了收不收钱？有免费额度吗？**
 
-按调用次数计费，每千次 $0.56 起。失败、空结果、参数错误和鉴权失败都不收费。新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见定价页 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=bilibili-api&utm_content=zh_faq>
+按调用次数计费，每千次 $0.56 起。失败、参数错误和鉴权失败都不收费。
 
 **能把 B站接口接进 Claude、Cursor 吗？**
 
